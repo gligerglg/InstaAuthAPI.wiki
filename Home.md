@@ -38,7 +38,7 @@ dependencies {
 ``` 
 
 #### 3.Permission
-Add INTERNET permission to the Android Manifest file.
+Add **INTERNET ** permission to the Android Manifest file.
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
@@ -119,3 +119,4 @@ To perform Instagram logOut action just use the code segment given below. The se
 InstaAuthAPI.logOut(this);
 ```
 
+Happy Coding!!! :)
