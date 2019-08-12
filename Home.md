@@ -47,5 +47,20 @@ Add INTERNET permission to the Android Manifest file.
 ## Prepare a sandbox User
 
 It's time to create an Instagram sandbox user for testing purposes. Please use the URL given below to navigate to the Instagram Developer Console.
-[https://www.instagram.com/developer/clients/register/](https://www.instagram.com/developer/clients/register/) 
+
+[https://www.instagram.com/developer/clients/register/](https://www.instagram.com/developer/clients/register/)
+ 
 After the registration process you will be able to have the **client_id** and the **redirect_url** for the sandbox user.
+
+## Time to Code
+#### Step 1 : Initialize InstaAuthAPI client
+
+In your activity, create a new InstaAuthAPI client by providing the **client_id **(Mandatory) and the **redirect_url **(Optional)
+
+```java
+InstaAuthAPI authAPI = new InstaAuthAPI.Builder(this)
+                .setClientId("ENTER_YOUR_CLIENT_ID_HERE")
+                .setRedirectURL("ENTER_YOUR_REDIRECT_URL_HERE")
+                .setRedirectOnSuccess(true)
+                .build();
+```
