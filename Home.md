@@ -53,7 +53,7 @@ It's time to create an Instagram sandbox user for testing purposes. Please use t
 After the registration process you will be able to have the **client_id** and the **redirect_url** for the sandbox user.
 
 ## Time to Code
-#### Step 1 : Initialize InstaAuthAPI client
+#### Initialize InstaAuthAPI client
 
 In your activity, create a new InstaAuthAPI client by providing the **client_id** (Mandatory) and the **redirect_url**  (Optional)
 
@@ -106,14 +106,14 @@ InstaAuthAPI.getDefaultSession(this,new InstagramSessionHandler() {
 
 In this code segment we will not initiate an another InstaAuthAPI client but we need to provide the activity context as a parameter.
 
-#### Is session available
+### Is session available
 What if you need to check whether the Instagram session is still available in the application. Use the below code segment
 
 ```java
 InstaAuthAPI.isSessionAvailable(this);
 ```
 
-#### LogOut
+### LogOut
 To perform Instagram logOut action just use the code segment given below. The sessions will be destroyed automatically.
 ```java
 InstaAuthAPI.logOut(this);
