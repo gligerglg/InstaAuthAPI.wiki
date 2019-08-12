@@ -55,7 +55,7 @@ After the registration process you will be able to have the **client_id** and th
 ## Time to Code
 #### Step 1 : Initialize InstaAuthAPI client
 
-In your activity, create a new InstaAuthAPI client by providing the **client_id ** (Mandatory) and the **redirect_url **  (Optional)
+In your activity, create a new InstaAuthAPI client by providing the **client_id** (Mandatory) and the **redirect_url**  (Optional)
 
 ```java
 InstaAuthAPI authAPI = new InstaAuthAPI.Builder(this)
