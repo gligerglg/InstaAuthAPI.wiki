@@ -20,7 +20,7 @@ Once a user has authenticated successfully, the library maintain the relevant se
 #### 1.Project Gradle
 Add the code segment given below to the build.gradle(Project) file.
 
-```groovy
+```java
 allprojects {
     repositories {
       maven { url 'https://jitpack.io' }  
@@ -43,3 +43,9 @@ Add INTERNET permission to the Android Manifest file.
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
 ```
+
+## Prepare a sandbox User
+
+It's time to create an Instagram sandbox user for testing purposes. Please use the URL given below to navigate to the Instagram Developer Console.
+[https://www.instagram.com/developer/clients/register/](https://www.instagram.com/developer/clients/register/) 
+After the registration process you will be able to have the **client_id** and the **redirect_url** for the sandbox user.
