@@ -33,6 +33,13 @@ Add the code segment given below to the build.gradle(App) file.
 
 ```java
 dependencies {
-	        implementation 'com.github.gligerglg:InstaAuthAPI:1.0.1'
-	}
+    implementation 'com.github.gligerglg:InstaAuthAPI:1.0.1'
+}
 ``` 
+
+#### Permission
+Add INTERNET permission to the Android Manifest file.
+
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+```
