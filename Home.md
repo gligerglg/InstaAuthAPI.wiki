@@ -6,4 +6,5 @@ In most enterprise mobile application, the primary user authentication method is
 
 Instagram is a one of popular social media network but currently there is no SDK published to perform login and manage sessions for android applications. In this article I'm going to introduce a simple 3rd party library to perform above use cases for android app developments.
 
- 
+***
+## V1.0.1 - Initial Launch
