@@ -67,5 +67,19 @@ InstaAuthAPI authAPI = new InstaAuthAPI.Builder(this)
 
 In the builder, you will see there is a method called
  ` setRedirectOnSuccess(true) ` 
-by giving **true** as the value, once the user has authenticated successfully app will redirect to the given redirect URL automatically or you can set it as **false** then the user has authenticated successfully the dialog will dismiss automatically. In some cases we really do not want to redirect the user to another page. Now it's time to use the initiated client.
+by giving **true** for the value, once the user has authenticated successfully, the app will redirect to the given redirect URL automatically or when you can set it as **false** and when the user has authenticated successfully the dialog will dismiss automatically. In some cases we really do not want to redirect the user to another page. Now it's time to use the initiated client.
 
+```java
+authAPI.logIn(new InstagramSessionHandler() {
+            @Override
+            public void onProfileDataReceived(Profile profile) {
+                startActivity(new Intent(MainActivity.this,ProfileActivity.class));
+                finish();
+            }
+
+            @Override
+            public void onErrorOccurred(String error) {
+                Toast.makeText(getApplicationContext(),error,Toast.LENGTH_LONG).show();
+            }
+        });
+```
