@@ -11,3 +11,7 @@ Instagram is a one of popular social media network but currently there is no SDK
 
 1. Simpler User Authentication
 2. Session Management
+
+Simpler User Authentication is similar as Facebook authentication process. It provides a dialog box to fill out client's Instagram username and password and redirect to the given web address after a successful login. But this is the normal path of the library. On the other side, the library provides better ways to handle app use cases also. As an example, there can be an application which handle only the authentication part and no need to redirect to a custom page after authentication. This scenario can be handle by the library easily. 
+
+Once a user has authenticated successfully, the library maintain the relevant session automatically. That means, the developer is able to Manage current authenticated user from anywhere of the application. More than that, the library provides better error handling UI for the application. Network error and run-time http service errors   
