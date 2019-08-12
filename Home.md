@@ -16,12 +16,14 @@ Simpler User Authentication is similar as Facebook authentication process. It pr
 
 Once a user has authenticated successfully, the library maintain the relevant session automatically. That means, the developer is able to Manage current authenticated user from anywhere of the application. More than that, the library provides better error handling UI for the application. When the network errors and run-time http service errors have occured the library will handle them by proper UI by it self.
 
-##Setup
-####Project Gradle
+## Setup
+#### Project Gradle
 Add the code segment given below to the build.gradle(Project) file.
 
-`allprojects {
+`
+allprojects {
     repositories {
       maven { url 'https://jitpack.io' }  
     }
-}` 
+}
+` 
