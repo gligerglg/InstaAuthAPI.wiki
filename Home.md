@@ -17,10 +17,10 @@ Simpler User Authentication is similar as Facebook authentication process. It pr
 Once a user has authenticated successfully, the library maintain the relevant session automatically. That means, the developer is able to Manage current authenticated user from anywhere of the application. More than that, the library provides better error handling UI for the application. When the network errors and run-time http service errors have occured the library will handle them by proper UI by it self.
 
 ## Setup
-#### Project Gradle
+#### 1.Project Gradle
 Add the code segment given below to the build.gradle(Project) file.
 
-```java
+```groovy
 allprojects {
     repositories {
       maven { url 'https://jitpack.io' }  
@@ -28,7 +28,7 @@ allprojects {
 }
 ``` 
 
-#### App Gradle
+#### 2.App Gradle
 Add the code segment given below to the build.gradle(App) file.
 
 ```java
@@ -37,7 +37,7 @@ dependencies {
 }
 ``` 
 
-#### Permission
+#### 3.Permission
 Add INTERNET permission to the Android Manifest file.
 
 ```xml
