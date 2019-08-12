@@ -20,10 +20,10 @@ Once a user has authenticated successfully, the library maintain the relevant se
 #### Project Gradle
 Add the code segment given below to the build.gradle(Project) file.
 
-`
+```java
 allprojects {
     repositories {
       maven { url 'https://jitpack.io' }  
     }
 }
-` 
+``` 
