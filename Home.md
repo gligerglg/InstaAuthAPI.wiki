@@ -83,3 +83,5 @@ authAPI.logIn(new InstagramSessionHandler() {
             }
         });
 ```
+
+InstaAuthAPI client has a public method called `login()` By invoking this method you will able to have the profile data of the authenticated user using **InstagramSessionHandler()** interface and the session will be handled automatically.
