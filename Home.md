@@ -84,4 +84,38 @@ authAPI.logIn(new InstagramSessionHandler() {
         });
 ```
 
-InstaAuthAPI client has a public method called `login()` By invoking this method you will able to have the profile data of the authenticated user using **InstagramSessionHandler()** interface and the session will be handled automatically.
+InstaAuthAPI client has a public method called `login()` By invoking this method you will able to have the profile data of the authenticated user using **InstagramSessionHandler()** interface and the session will be handled automatically. Once you are done the authentication part, now you will be able to handle the Instagram session from anytime anywhere. Here is a code sample which show you to fetch the user data from InstaAuthAPI session using interfaces.
+
+```java
+InstaAuthAPI.getDefaultSession(this,new InstagramSessionHandler() {
+            @Override
+            public void onProfileDataReceived(Profile profile) {
+                Picasso.get().load(profile.getPrfilePicture()).into(profileImage);
+                txtBio.setText(profile.getBio());
+                txtFullname.setText(profile.getFullName());
+                txtUsername.setText(profile.getUsername());
+                txtWeb.setText(profile.getWebsite());
+            }
+
+            @Override
+            public void onErrorOccurred(String error) {
+                Toast.makeText(getApplicationContext(),error,Toast.LENGTH_LONG).show();
+            }
+        });
+``` 
+
+In this code segment we will not initiate an another InstaAuthAPI client but we need to provide the activity context as a parameter.
+
+#### Is session available
+What if you need to check whether the Instagram session is still available in the application. Use the below code segment
+
+```java
+InstaAuthAPI.isSessionAvailable(this);
+```
+
+#### LogOut
+To perform Instagram logOut action just use the code segment given below. The sessions will be destroyed automatically.
+```java
+InstaAuthAPI.logOut(this);
+```
+
