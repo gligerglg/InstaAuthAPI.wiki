@@ -27,3 +27,12 @@ allprojects {
     }
 }
 ``` 
+
+#### App Gradle
+Add the code segment given below to the build.gradle(App) file.
+
+```java
+dependencies {
+	        implementation 'com.github.gligerglg:InstaAuthAPI:1.0.1'
+	}
+``` 
